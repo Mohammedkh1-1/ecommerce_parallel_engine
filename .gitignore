@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+djangonew/
+*.virtualenv/
+
+# Django database files
+db.sqlite3
+db.sqlite3-*
+*.sqlite3
+*.sqlite3-*
+
+# Django generated files
+media/
+staticfiles/
+local_settings.py
+
+# Environment variables / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Celery / Redis temporary files
+celerybeat-schedule
+celerybeat.pid
+
+# Uploaded/generated seed backups
+*.bak
+*.tmp
+
+# Misc
+*.swp
+*.swo

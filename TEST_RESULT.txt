@@ -1,0 +1,18 @@
+Creating test database for alias 'default'...
+request_metric path=/api/accounts/register/ method=POST status=201 duration_ms=240.5
+.request_metric path=/api/cart/items/ method=POST status=201 duration_ms=4.95
+request_metric path=/api/cart/items/ method=POST status=400 duration_ms=0.98
+Bad Request: /api/cart/items/
+....request_metric path=/api/dashboard/system-health/ method=GET status=200 duration_ms=1.97
+.request_metric path=/api/inventory/movements/adjust/ method=POST status=201 duration_ms=5.39
+.request_metric path=/api/orders/ method=POST status=201 duration_ms=8.42
+.request_metric path=/api/orders/ method=POST status=400 duration_ms=2.59
+Bad Request: /api/orders/
+.
+----------------------------------------------------------------------
+Ran 9 tests in 1.278s
+
+OK
+Destroying test database for alias 'default'...
+Found 9 test(s).
+System check identified no issues (0 silenced).
